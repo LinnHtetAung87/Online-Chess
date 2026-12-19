@@ -1,0 +1,6 @@
+Online Chess - specs
+====================
+- Language: Python, UI: pygame (see requirements.txt)
+- Architecture: server.py accepts two clients; client.py renders the board (board.py/piece.py) and sends moves; game.py tracks turn/check state.
+- Run order: server first, then two clients (see README.md).
+- Converted from an empty (0-byte) file on 2026-12-19; nothing was deleted.
